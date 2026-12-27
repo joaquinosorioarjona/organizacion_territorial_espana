@@ -29,4 +29,4 @@ const P=new Map;svg.style.touchAction="none";svg.onpointerdown=e=>{P.set(e.point
 svg.onpointermove=e=>{const o=P.get(e.pointerId);if(!o)return;if(Math.hypot(e.clientX-down.clientX,e.clientY-down.clientY)<6&&P.size==1)return;moved=1;if(P.size==2){const q=[...P.values()].find(p=>p.pointerId!=e.pointerId),d=p=>Math.hypot(p.clientX-q.clientX,p.clientY-q.clientY);zoom(d(e)/(d(o)||1),...pt(q))}else{const r=svg.getBoundingClientRect();V[0]-=(e.clientX-o.clientX)/r.width*V[2];V[1]-=(e.clientY-o.clientY)/r.height*V[3];pop.hidden=true;view()}P.set(e.pointerId,e)};
 window.onpointerup=window.onpointercancel=e=>P.delete(e.pointerId);
 for(const[l,f]of[["+",1.6],["−",.625],["Ver todo",.01]]){const b=document.createElement("button");b.textContent=l;b.style.cssText="padding:4px 12px;margin:0 4px 4px 0";b.onclick=()=>zoom(f);$("#zm").append(b)}
-for(const y of A){const b=document.createElement("button");b.textContent=y;b.onclick=()=>show(y);$("nav").append(b)}show("1787")</script></body></html>
+for(const y of A){const b=document.createElement("button");b.textContent=y;b.onclick=()=>show(y);$("nav").append(b)}show("197 a.C.")</script></body></html>
